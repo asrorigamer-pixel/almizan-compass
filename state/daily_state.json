@@ -103,6 +103,41 @@
           "cat": "Ibadah",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "keluarga_malam": {
+          "title": "Quality Time Keluarga (Mode Senyap WA Reguler)",
+          "cat": "Keluarga",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "isya_berkas": {
+          "title": "Salat Isya & Rapikan Berkas Kandidat Malam",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "trading_malam": {
+          "title": "Sesi Trading Malam (Pasca-News USD)",
+          "cat": "Trading",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        }
+      },
+      "recap_sent": true
+    },
+    "2026-12-19": {
+      "tasks": {
+        "subuh": {
+          "title": "Salat Subuh & Wirid Ringkas",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
       }
     }
