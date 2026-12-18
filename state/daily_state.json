@@ -61,6 +61,12 @@
           "cat": "Kerja",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "zuhur_pulang": {
+          "title": "Pulang Siang: Salat Zuhur & Wirid",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
       }
     }
