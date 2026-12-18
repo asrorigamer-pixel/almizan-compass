@@ -3,3 +3,7 @@ Tanggal,ID_Tugas,Kegiatan,Kategori,Status,Skor,Waktu_Klik
 2026-12-18,absen_masuk,Absensi Login Kerja (POI / Kantor),Kerja,❌ Tidak Dikerjakan (10:29),0,10:29
 2026-12-18,absen_masuk,Absensi Login Kerja (POI / Kantor),Kerja,❌ Tidak Dikerjakan (10:29),0,10:29
 2026-12-18,dhuha,Salat Dhuha (2–4 Rakaat),Ibadah,❌ Tidak Dikerjakan (10:29),0,10:29
+2026-12-18,keluarga_siang,"Kawal Onboarding 13.00, Makan, & Urus Bayi",Keluarga,✅ Berhasil (12:48),100,12:48
+2026-12-18,zuhur_pulang,Pulang Siang: Salat Zuhur & Wirid,Ibadah,✅ Berhasil (12:48),100,12:48
+2026-12-18,posting_batch1,Posting Loker & Sapu Bersih Chat Pagi,Kerja,✅ Berhasil (12:49),100,12:49
+2026-12-18,gali_data_lama,Gali Database Lama (>3 Bln) & Input Form,Kerja,⚠️ Kurang Maksimal (12:49),50,12:49
