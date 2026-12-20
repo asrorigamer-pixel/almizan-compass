@@ -239,7 +239,44 @@
       "recap_sent": true
     },
     "2026-12-20": {
-      "tasks": {}
+      "tasks": {
+        "subuh": {
+          "title": "Salat Subuh & Wirid Ringkas",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "dhuha": {
+          "title": "Salat Dhuha (2–4 Rakaat)",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "visit_ortu": {
+          "title": "Tengok Orang Tua (5–7 Menit dari Rumah)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "zuhur_libur": {
+          "title": "Salat Zuhur & Istirahat Siang",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "visit_mertua": {
+          "title": "Silaturahmi ke Rumah Mertua (30–45 Menit)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
