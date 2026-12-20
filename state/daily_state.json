@@ -275,8 +275,48 @@
           "cat": "Keluarga",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "ashar_dzikir_libur": {
+          "title": "Salat Ashar & Dzikir Sore Gus Baha",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "maghrib": {
+          "title": "Salat Maghrib",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "keluarga_malam": {
+          "title": "Quality Time Keluarga (Mode Senyap WA Reguler)",
+          "cat": "Keluarga",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "isya_berkas": {
+          "title": "Salat Isya & Rapikan Berkas Kandidat Malam",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "trading_malam": {
+          "title": "Sesi Trading Malam (Pasca-News USD)",
+          "cat": "Trading",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "niat_puasa_besok": {
+          "title": "Persiapan Sahur Besok (✨ Puasa Sunnah Senin)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
-      }
+      },
+      "recap_sent": true
+    },
+    "2026-12-21": {
+      "tasks": {}
     }
   }
 }
