@@ -316,7 +316,74 @@
       "recap_sent": true
     },
     "2026-12-21": {
-      "tasks": {}
+      "tasks": {
+        "sahur_subuh": {
+          "title": "Sahur & Salat Subuh (✨ Puasa Sunnah Senin)",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Terlewat (Bot Offline)",
+          "score": 0
+        },
+        "dhuha": {
+          "title": "Salat Dhuha (2–4 Rakaat)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "absen_masuk": {
+          "title": "Absensi Login Kerja (POI / Kantor)",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "onboarding_pagi": {
+          "title": "Kawal Onboarding Kurir Sesi 09.00",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "koordinasi_gudang": {
+          "title": "Koordinasi Kepala Gudang / OPS & Cek BPO",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "gali_data_lama": {
+          "title": "Gali Database Lama (>3 Bln) & Input Form",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "posting_batch1": {
+          "title": "Posting Loker & Sapu Bersih Chat Pagi",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "zuhur_pulang": {
+          "title": "Pulang Siang: Salat Zuhur & Wirid",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "keluarga_siang": {
+          "title": "Kawal Onboarding 13.00, Makan, & Urus Bayi",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "power_nap": {
+          "title": "Power Nap / Rebahan Tanpa Layar HP",
+          "cat": "Istirahat",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
