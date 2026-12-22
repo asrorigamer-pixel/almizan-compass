@@ -488,6 +488,42 @@
           "cat": "Istirahat",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "kerja_sore": {
+          "title": "Sapu Bersih Chat Siang & Pantau Sesi London",
+          "cat": "Kerja",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "ashar": {
+          "title": "Salat Ashar & Wirid Ringkas",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "mengajar_tpq": {
+          "title": "Berangkat Mengajar TPQ (Masuk 16.15 WIB)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "maghrib": {
+          "title": "Salat Maghrib & Dzikir Sore",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "keluarga_malam": {
+          "title": "Quality Time Keluarga (Mode Senyap WA Reguler)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "isya_berkas": {
+          "title": "Salat Isya & Rapikan Berkas Kandidat Malam",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
       }
     }
