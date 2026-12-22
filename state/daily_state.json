@@ -524,8 +524,24 @@
           "cat": "Ibadah",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "trading_malam": {
+          "title": "Sesi Trading Malam (Pasca-News USD)",
+          "cat": "Trading",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "niat_puasa_besok": {
+          "title": "Persiapan Sahur Besok (✨ Ayyamul Bidh (13 Hijriah))",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
-      }
+      },
+      "recap_sent": true
+    },
+    "2026-12-23": {
+      "tasks": {}
     }
   }
 }
