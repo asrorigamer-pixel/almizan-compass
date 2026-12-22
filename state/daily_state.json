@@ -420,6 +420,28 @@
           "score": 0
         }
       }
+    },
+    "2026-12-22": {
+      "tasks": {
+        "subuh": {
+          "title": "Salat Subuh & Wirid Ringkas",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dhuha": {
+          "title": "Salat Dhuha (2–4 Rakaat)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
