@@ -660,7 +660,26 @@
       "recap_sent": true
     },
     "2026-12-24": {
-      "tasks": {}
+      "tasks": {
+        "sahur_subuh": {
+          "title": "Sahur & Salat Subuh (✨ Puasa Sunnah Kamis & Ayyamul Bidh (14 Hijriah))",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dhuha": {
+          "title": "Salat Dhuha (2–4 Rakaat)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
