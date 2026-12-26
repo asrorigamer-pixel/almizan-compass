@@ -892,7 +892,20 @@
       "recap_sent": true
     },
     "2026-12-26": {
-      "tasks": {}
+      "tasks": {
+        "subuh": {
+          "title": "Salat Subuh & Wirid Ringkas",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
