@@ -1035,6 +1035,36 @@
           "cat": "Ibadah",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "visit_mertua": {
+          "title": "Silaturahmi ke Rumah Mertua (30–45 Menit)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "ashar_dzikir_libur": {
+          "title": "Salat Ashar & Dzikir Sore Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "maghrib": {
+          "title": "Salat Maghrib",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "keluarga_malam": {
+          "title": "Quality Time Keluarga (Mode Senyap WA Reguler)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "isya_berkas": {
+          "title": "Salat Isya & Rapikan Berkas Kandidat Malam",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
       }
     }
