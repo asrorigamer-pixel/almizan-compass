@@ -1017,6 +1017,24 @@
           "cat": "Ibadah",
           "status": "Belum Dicentang",
           "score": 0
+        },
+        "dhuha": {
+          "title": "Salat Dhuha (2–4 Rakaat)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "visit_ortu": {
+          "title": "Tengok Orang Tua (5–7 Menit dari Rumah)",
+          "cat": "Keluarga",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "zuhur_libur": {
+          "title": "Salat Zuhur & Istirahat Siang",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
         }
       }
     }
