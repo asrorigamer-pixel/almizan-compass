@@ -1082,7 +1082,20 @@
       "recap_sent": true
     },
     "2026-12-28": {
-      "tasks": {}
+      "tasks": {
+        "sahur_subuh": {
+          "title": "Sahur & Salat Subuh (✨ Puasa Sunnah Senin)",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        },
+        "dzikir_pagi": {
+          "title": "Paket Dzikir Pagi Gus Baha",
+          "cat": "Ibadah",
+          "status": "Belum Dicentang",
+          "score": 0
+        }
+      }
     }
   }
 }
